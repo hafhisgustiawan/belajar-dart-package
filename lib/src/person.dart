@@ -1,0 +1,1 @@
+String sayHello<T>(T name) => 'Hello $name';
